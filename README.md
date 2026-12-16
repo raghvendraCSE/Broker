@@ -32,7 +32,8 @@ Broker/
 ├── index.html
 ├── styles.css
 ├── script.js
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
 ## 🚀 Getting Started
@@ -50,7 +51,7 @@ git clone https://github.com/raghvendraCSE/Broker.git
 
 ## 🌐 Live Website
 
-[View the Broker repository](https://github.com/raghvendraCSE/Broker)
+[View live website](https://raghvendraCSE.github.io/Broker/)
 
 ## 📩 Contact
 
