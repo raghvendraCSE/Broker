@@ -1,8 +1,8 @@
-# 🏠 ConfirmSeat
+# 🏠 Broker
 
 ### Find a place that feels like home.
 
-**ConfirmSeat** is a responsive rental accommodation website designed to help students and working professionals explore rooms, PGs, and flats near their colleges or workplaces.
+**Broker** is a responsive rental accommodation website designed to help students and working professionals explore rooms, PGs, and flats near their colleges or workplaces.
 
 Our goal is to make rental searching simpler through useful property details, budget filters, and easy communication.
 
@@ -27,16 +27,12 @@ Our goal is to make rental searching simpler through useful property details, bu
 ## 📂 Project Structure
 
 ```text
-ConfirmSeat/
+Broker/
 │
 ├── index.html
 ├── styles.css
 ├── script.js
-├── README.md
-│
-└── assets/
-    ├── confirmseat-logo.png
-    └── favicon.png
+└── README.md
 ```
 
 ## 🚀 Getting Started
@@ -46,7 +42,7 @@ No installation or additional dependencies are required.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/raghvendracse/ConfirmSeat.git
+git clone https://github.com/raghvendraCSE/Broker.git
 ```
 
 2. Open the project folder.
@@ -54,7 +50,7 @@ git clone https://github.com/raghvendracse/ConfirmSeat.git
 
 ## 🌐 Live Website
 
-[Visit ConfirmSeat](https://raghvendracse.github.io/Confirm_Seat/)
+[View the Broker repository](https://github.com/raghvendraCSE/Broker)
 
 ## 📩 Contact
 
@@ -81,6 +77,6 @@ This project is developed for educational and demonstration purposes.
 
 ---
 
-### ConfirmSeat
+### Broker
 
 **Making rental accommodation simpler, safer, and more accessible.**
